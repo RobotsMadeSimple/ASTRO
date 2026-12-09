@@ -16,6 +16,7 @@ ASTRO/
 │   ├── J2/                     # 3 parts
 │   ├── J3/                     # 6 parts
 │   ├── J4/
+│   ├── Controller/             # 4 parts (back plate, top/bottom base plates, bracket)
 │   ├── Electrical/             # 3 parts
 │   └── Shared/
 ├── docs/                       # Assembly manual and BOM
